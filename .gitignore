@@ -1,0 +1,4 @@
+.env
+cinetracker.db
+__pycache__/
+*.py[cod]
